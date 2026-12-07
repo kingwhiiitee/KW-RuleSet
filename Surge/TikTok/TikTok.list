@@ -1,7 +1,12 @@
-# TikTok — verified 2026-11-07
+# TikTok — verified 2026-12-08
 # Whole-domain suffixes. snssdk.com stays in Douyin.
+# Note: place TikTok.list above Douyin.list so *-tt.byteimg.com / *-mus.pstatp.com
+# are not shadowed by byteimg.com / pstatp.com in Douyin.list.
 # https://github.com/Semporia/TikTok-Unlock/blob/master/Surge/TikTok.list
 DOMAIN,p16-tiktokcdn-com.akamaized.net
+DOMAIN-SUFFIX,byteeffecttos-g.com
+DOMAIN-SUFFIX,bytegecko-i18n.com
+DOMAIN-SUFFIX,byteglb.com
 DOMAIN-SUFFIX,byteintl.com
 DOMAIN-SUFFIX,byteintlapi.com
 DOMAIN-SUFFIX,byteoversea.com
@@ -15,15 +20,23 @@ DOMAIN-SUFFIX,musical.ly
 DOMAIN-SUFFIX,sgsnssdk.com
 DOMAIN-SUFFIX,sgpstatp.com
 DOMAIN-SUFFIX,tik-tokapi.com
+DOMAIN-SUFFIX,tiktok-row.net
 DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,tiktokcdn-eu.com
+DOMAIN-SUFFIX,tiktokcdn-in.com
 DOMAIN-SUFFIX,tiktokcdn-us.com
 DOMAIN-SUFFIX,tiktokcdn.com
+DOMAIN-SUFFIX,tiktokd.org
+DOMAIN-SUFFIX,tiktokglobalshop.com
+DOMAIN-SUFFIX,tiktokglobalshopv.com
+DOMAIN-SUFFIX,tiktokrow-cdn.com
 DOMAIN-SUFFIX,tiktokshop.com
 DOMAIN-SUFFIX,tiktokv.com
 DOMAIN-SUFFIX,tiktokv.eu
 DOMAIN-SUFFIX,tiktokv.us
+DOMAIN-SUFFIX,tiktokw.eu
 DOMAIN-SUFFIX,tiktokw.us
+DOMAIN-SUFFIX,ttlivecdn.com
 DOMAIN-SUFFIX,ttwstatic.com
 DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-KEYWORD,-tiktok-
