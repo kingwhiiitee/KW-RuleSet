@@ -1,0 +1,13 @@
+# Notion — verified 2026-12-21
+# Official sites: https://www.notion.so , https://www.notion.com
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,notion.com
+DOMAIN-SUFFIX,notion.site
+DOMAIN-SUFFIX,notion.new
+DOMAIN-SUFFIX,notion-static.com
+DOMAIN-SUFFIX,notionusercontent.com
+DOMAIN-SUFFIX,makenotion.com
+
+# Note: shared telemetry (datadoghq, sentry, segment, intercom) is already
+# covered by ChatGPT.list (美国).
+# No IP rules: edges sit behind shared AWS / Cloudflare CDN space.

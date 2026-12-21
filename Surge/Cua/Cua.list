@@ -1,0 +1,7 @@
+# Cua (Computer-Use Agents / Spaces / Sandboxes) — verified 2026-12-21
+# Official sites: https://cua.ai , https://trycua.com
+DOMAIN-SUFFIX,cua.ai
+DOMAIN-SUFFIX,trycua.com
+
+# Covers api.cua.ai, auth.cua.ai, relay.cua.ai, vk-mcp.cua.ai.
+# No IP rules: backend hosts sit behind shared AWS / CDN space.

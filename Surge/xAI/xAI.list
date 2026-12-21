@@ -1,0 +1,13 @@
+# xAI / Grok — verified 2026-12-21
+# Official sites: https://x.ai , https://grok.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,grokcli.io
+DOMAIN-SUFFIX,grokipedia.com
+
+# Note: Twitter/X core domains (x.com / twimg.com) stay in Twitter.list (美国).
+# Cloudflare Turnstile and shared telemetry (challenges.cloudflare.com,
+# sentry.io, statsig, etc.) are already covered by ChatGPT.list (美国).
+# No IP rules: edge hosts sit behind shared Cloudflare space.

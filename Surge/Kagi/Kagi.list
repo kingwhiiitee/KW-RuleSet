@@ -1,0 +1,10 @@
+# Kagi Search / Assistant / Orion — verified 2026-12-21
+# Official sites: https://kagi.com , https://kagi.org
+DOMAIN-SUFFIX,kagi.com
+DOMAIN-SUFFIX,kagisuggest.com
+DOMAIN-SUFFIX,kagi.org
+DOMAIN-SUFFIX,orionfeedback.org
+
+# Note: p.kagi.com, translate.kagi.com, news.kagi.com, help.kagi.com are
+# covered by DOMAIN-SUFFIX,kagi.com.
+# No IP rules: edge hosts sit behind shared GCP / CDN space.
