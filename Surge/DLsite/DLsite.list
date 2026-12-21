@@ -1,0 +1,26 @@
+# DLsite / EISYS / viviON Ecosystem — verified 2026-12-22
+# Official sites: https://www.dlsite.com , https://play.dlsite.com , https://ci-en.dlsite.com
+# Core DLsite & CDN
+DOMAIN-SUFFIX,dlsite.com
+DOMAIN-SUFFIX,dlsite.jp
+DOMAIN-SUFFIX,dlsite.com.tw
+DOMAIN-SUFFIX,dlsitestudio.com
+DOMAIN-SUFFIX,dlaf.jp
+
+# Sister services & media/audio preview (CI-en / Chobit / comipo / Nijiyome / Triokini / Min-hon)
+DOMAIN-SUFFIX,chobit.cc
+DOMAIN-SUFFIX,ci-en.jp
+DOMAIN-SUFFIX,ci-en.net
+DOMAIN-SUFFIX,comipo.app
+DOMAIN-SUFFIX,min-hon.net
+DOMAIN-SUFFIX,nijiyome.jp
+DOMAIN-SUFFIX,nijiyome.com
+DOMAIN-SUFFIX,triokini.com
+DOMAIN-SUFFIX,2nd-rtl.com
+
+# Operator & viviON / DLpay ecosystem
+DOMAIN-SUFFIX,eisys.co.jp
+DOMAIN-SUFFIX,vivion.jp
+DOMAIN-SUFFIX,vivion-bcs.com
+DOMAIN-SUFFIX,vivionblue.com
+DOMAIN-SUFFIX,dlpay-crypto.com
