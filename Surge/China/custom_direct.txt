@@ -1,0 +1,9 @@
+# Curated non-.cn Chinese domains missed by upstream CN lists.
+# Format: leading dot (.example.com) = DOMAIN-SUFFIX; no leading dot = DOMAIN.
+.95533.com
+.anker.com
+.ugreen.com
+.nikki4.com
+.wegamex.com
+.baidustatic.com
+.steamchina.com

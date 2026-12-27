@@ -1,0 +1,22 @@
+# Foreign, polluted, or conflicting domains excluded from upstream CN lists.
+# Entries match both the exact domain and any subdomain beneath it.
+ms
+stripe.com
+huggingface.co
+hf.co
+hf.space
+steamcommunity-a.akamaihd.net
+steampowered.com
+steamcommunity.com
+steamstatic.com
+steamusercontent.com
+analytics.strava.com
+ip.istatmenus.app
+api.blipsandchitz.me
+images-cn.ssl-images-amazon.com
+2mdn-cn.net
+admob-cn.com
+app-analytics-services.com
+app-measurement-cn.com
+futunn.com
+cdn.globalsigncdn.com.cdn.cloudflare.net
