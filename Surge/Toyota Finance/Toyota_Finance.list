@@ -1,8 +1,10 @@
-# Toyota Finance (Japan) — additions verified 2026-11-18
+# Toyota Finance (Japan) — additions verified 2026-12-28
 DOMAIN-SUFFIX,toyota-finance.co.jp
 DOMAIN-SUFFIX,tscubic.com
 DOMAIN-SUFFIX,ts3card.com
 DOMAIN-SUFFIX,toyota-wallet.com
+DOMAIN-SUFFIX,toyota-wallet.jp
+DOMAIN-SUFFIX,toyota-fs.com
 DOMAIN-SUFFIX,tfsc.jp
 DOMAIN-SUFFIX,id.toyota
 DOMAIN-SUFFIX,toyota.jp
@@ -23,6 +25,12 @@ DOMAIN-SUFFIX,tscubic-shopping.com
 DOMAIN,toyotawallet.dpost-k.jp
 # faq.toyota-wallet.com CNAMEs to the OKBiz FAQ host.
 DOMAIN,toyota-wallet.okbiz.jp
+
+# Payment rail / issuer partners (SMBC Card iD/Mastercard, Vpass, QUICPay, iD).
+DOMAIN-SUFFIX,smbc-card.com
+DOMAIN-SUFFIX,vpass.ne.jp
+DOMAIN-SUFFIX,quicpay.jp
+DOMAIN-SUFFIX,id-credit.com
 
 # JPNIC assignments to TOYOTA FINANCE CORPORATION, not provider/CDN ranges.
 # FINANCE-WEB1 includes www.toyota-finance.co.jp and service.ts3card.com.
