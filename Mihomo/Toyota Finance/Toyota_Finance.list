@@ -33,6 +33,10 @@ payload:
     - DOMAIN-SUFFIX,quicpay.jp
     - DOMAIN-SUFFIX,id-credit.com
 
+    # TOYOTA Wallet core backend (TIS PAYCIERGE: eternity-api/walletqr) & in-app platform (KARTE).
+    - DOMAIN-SUFFIX,paycierge.com
+    - DOMAIN-SUFFIX,karte.io
+
     # JPNIC assignments to TOYOTA FINANCE CORPORATION, not provider/CDN ranges.
     # FINANCE-WEB1 includes www.toyota-finance.co.jp and service.ts3card.com.
     # https://jpnic.rdap.apnic.net/ip/14.192.44.96/28
