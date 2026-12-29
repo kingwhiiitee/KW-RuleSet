@@ -1,0 +1,22 @@
+# Fireworks AI / Fireworks Nexus — verified 2026-12-29
+# Official sites: https://fireworks.ai , https://nexus.fireworks.ai , https://app.fireworks.ai
+# Covers api.fireworks.ai, *.api.fireworks.ai (us/us-east/us-west/eu),
+# nexus.fireworks.ai, app.fireworks.ai, gateway.fireworks.ai,
+# device-auth.fireworks.ai, router.fireworks.ai, mcp.fireworks.ai,
+# docs.fireworks.ai, status.fireworks.ai, trust.fireworks.ai.
+DOMAIN-SUFFIX,fireworks.ai
+
+# Fireworks Nexus / firectl OAuth + PKCE Hosted UI & Cognito IDP (us-west-2).
+# Keep exact hosts so unrelated amazoncognito.com / us-west-2.amazonaws.com
+# tenants are not affected (overrides Netflix.list .us-west-2.amazonaws.com).
+DOMAIN,fireworks.auth.us-west-2.amazoncognito.com
+DOMAIN,cognito-idp.us-west-2.amazonaws.com
+
+# WorkOS SSO / AuthKit used by Fireworks Nexus & Console (api/js.workos.com).
+DOMAIN-SUFFIX,workos.com
+
+# Note: github.com / api.github.com / raw.githubusercontent.com (nexus-cli
+# installer & updates) stay in GitHub.list. Stripe, Cloudflare Turnstile,
+# Sentry, Google, OpenAI, Anthropic, and models.dev are already covered by
+# ChatGPT / Google / Claude / OpenCode lists (美国).
+# No IP rules: edge hosts sit behind shared Cloudflare / AWS / Vercel space.
